@@ -6484,5 +6484,43 @@
         "meta": "r/synthesizers · 오늘 가장 높은 업보트 2,481"
       }
     }
+  },
+  "2026-12-06": {
+    "tiktok": {
+      "lines": [
+        "가장 화제: '@Empro 🖤  new Song 🔥🔥🔥🔥🔥somebody Tag @mlindothev' — danyadevs (재생 1,900,000)",
+        "오늘 16건 수집 · 평균 재생 334,643 · 최고 1,900,000",
+        "자주 등장: maskandi, trending, now, musicproduction"
+      ],
+      "pick": {
+        "url": "https://www.tiktok.com/@danyadevs/video/7693209028708568372",
+        "title": "@Empro 🖤  new Song 🔥🔥🔥🔥🔥somebody Tag @mlindothevocalist Empro needs him on the s",
+        "meta": "danyadevs · 오늘 가장 높은 재생 1,900,000"
+      }
+    },
+    "instagram": {
+      "lines": [
+        "가장 화제: '#flstudio #musicproducer #mixingmastering' — redblood_music (좋아요 76,412)",
+        "오늘 20건 수집 · 평균 좋아요 16,736 · 최고 76,412",
+        "자주 등장: musicproducer, musicproduction, more, save"
+      ],
+      "pick": {
+        "url": "https://www.instagram.com/p/Dge7IHFhEiO/",
+        "title": "#flstudio #musicproducer #mixingmastering",
+        "meta": "redblood_music · 오늘 가장 높은 좋아요 76,412"
+      }
+    },
+    "reddit": {
+      "lines": [
+        "가장 화제: 'Ableton Live port for MS-DOS, update: running on' — r/synthesizers (업보트 1,038)",
+        "오늘 20건 수집 · 평균 업보트 218 · 최고 1,038",
+        "자주 등장: watmm, weekly, thread, duran"
+      ],
+      "pick": {
+        "url": "https://www.reddit.com/r/synthesizers/comments/1y8ogbf/ableton_live_port_for_msdos_update_running_on/",
+        "title": "Ableton Live port for MS-DOS, update: running on real hardware",
+        "meta": "r/synthesizers · 오늘 가장 높은 업보트 1,038"
+      }
+    }
   }
 }
