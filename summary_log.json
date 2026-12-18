@@ -6978,5 +6978,43 @@
         "meta": "r/synthesizers · 오늘 가장 높은 업보트 1,640"
       }
     }
+  },
+  "2026-12-19": {
+    "tiktok": {
+      "lines": [
+        "가장 화제: 'Song: Don’t Let Go — Zavyre 🕊️\n\nThank you for ev' — Zavyre (재생 4,000,000)",
+        "오늘 16건 수집 · 평균 재생 879,962 · 최고 4,000,000",
+        "자주 등장: producer, musicproducer, musicproduction, amapiano"
+      ],
+      "pick": {
+        "url": "https://www.tiktok.com/@zavyre.music/video/7713658968555441430",
+        "title": "Song: Don’t Let Go — Zavyre 🕊️\n\nThank you for every share, every stream and all ",
+        "meta": "Zavyre · 오늘 가장 높은 재생 4,000,000"
+      }
+    },
+    "instagram": {
+      "lines": [
+        "가장 화제: '#flstudio #musicproducer #mixingmastering' — redblood_music (좋아요 170,595)",
+        "오늘 20건 수집 · 평균 좋아요 22,722 · 최고 170,595",
+        "자주 등장: musicproducer, hai, vocal, mixingtips"
+      ],
+      "pick": {
+        "url": "https://www.instagram.com/p/Dge7IHFhEiO/",
+        "title": "#flstudio #musicproducer #mixingmastering",
+        "meta": "redblood_music · 오늘 가장 높은 좋아요 170,595"
+      }
+    },
+    "reddit": {
+      "lines": [
+        "가장 화제: 'I've built a proper expressive, isomorphic instr' — r/synthesizers (업보트 1,718)",
+        "오늘 20건 수집 · 평균 업보트 201 · 최고 1,718",
+        "자주 등장: into, lead, dark, tears"
+      ],
+      "pick": {
+        "url": "https://www.reddit.com/r/synthesizers/comments/1yjz3sl/ive_built_a_proper_expressive_isomorphic/",
+        "title": "I've built a proper expressive, isomorphic instrument from the ground up. Hall s",
+        "meta": "r/synthesizers · 오늘 가장 높은 업보트 1,718"
+      }
+    }
   }
 }
